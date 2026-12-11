@@ -2537,7 +2537,7 @@ http:
       require-body: true
       max-size: -1
       timeout: 60
-    - match: ^${args.weibo_hot}https?:\/\/boot.*weibo\.com\/v\d\/ad\/preload
+    - match: ^${args.weibo_ads}https?:\/\/boot.*weibo\.com\/v\d\/ad\/preload
       name: "weibo_json_625"
       type: response
       require-body: true
