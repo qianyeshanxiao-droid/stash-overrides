@@ -1580,19 +1580,19 @@ http:
     - >-
       https://yun.feidee.net/cab-draw-activity-ws/terminal/v1/draw-record/user-draw-result - reject-dict
     - >-
-      ^${args.weibo_ads}https?:\/\/api\.weibo\.cn\/\d\/statuses\/container_positive - reject-200
+      ^${args.weibo_hot}https?:\/\/api\.weibo\.cn\/\d\/statuses\/container_positive - reject-200
     - >-
       ^${args.weibo_ads}https?:\/\/api\.weibo\.cn\/\d\/push\/info - reject-200
     - >-
-      ^${args.weibo_ads}https?:\/\/api\.weibo\.cn\/.*account\/recommend_interesttags - reject-dict
+      ^${args.weibo_hot}https?:\/\/api\.weibo\.cn\/.*account\/recommend_interesttags - reject-dict
     - >-
-      ^${args.weibo_ads}https?:\/\/api\.weibo\.cn\/.*\/media_homelist - reject-200
+      ^${args.weibo_hot}https?:\/\/api\.weibo\.cn\/.*\/media_homelist - reject-200
     - >-
       ^${args.weibo_hot}https?:\/\/api\.weibo\.cn\/.*finder\/searchbarchange - reject-200
     - >-
       ^${args.weibo_ads}https?:\/\/api\.weibo\.cn\/\d\/ad\/preload - reject-dict
     - >-
-      ^${args.weibo_ads}https?:\/\/api\.weibo\.cn\/\d\/profile\/recommend_popuser - reject-dict
+      ^${args.weibo_hot}https?:\/\/api\.weibo\.cn\/\d\/profile\/recommend_popuser - reject-dict
     - >-
       ^${args.weibo_ads}https?:\/\/boot.*weibo\.com\/v\d\/ad\/realtime - reject-200
     - >-
