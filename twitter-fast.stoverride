@@ -1,0 +1,7 @@
+name: 推特直达节点
+desc: 推特域名规则置顶，命中直接走 Default Proxy，跳过后面几千条规则匹配
+rules:
+  - DOMAIN-SUFFIX,twitter.com,Default Proxy
+  - DOMAIN-SUFFIX,x.com,Default Proxy
+  - DOMAIN-SUFFIX,twimg.com,Default Proxy
+  - DOMAIN-SUFFIX,t.co,Default Proxy
