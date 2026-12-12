@@ -1,9 +1,9 @@
 name: 香港节点午夜自动切回
-desc: 每天 00:00 把 Streaming 切回 Fastest，防止早上忘切耗香港流量
+desc: 每天 03:00 把 Streaming 切回 Fastest，防止早上忘切耗香港流量
 cron:
   script:
     - name: hk-reset
-      cron: '0 0 * * *'
+      cron: '0 3 * * *'
       timeout: 10
 script-providers:
   hk-reset:
