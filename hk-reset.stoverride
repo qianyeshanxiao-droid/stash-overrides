@@ -1,0 +1,11 @@
+name: 香港节点午夜自动切回
+desc: 每天 00:00 把 Streaming 切回 Fastest，防止早上忘切耗香港流量
+cron:
+  script:
+    - name: hk-reset
+      cron: '0 0 * * *'
+      timeout: 10
+script-providers:
+  hk-reset:
+    url: https://cdn.jsdelivr.net/gh/qianyeshanxiao-droid/stash-overrides@main/hk-reset.js
+    interval: 86400
