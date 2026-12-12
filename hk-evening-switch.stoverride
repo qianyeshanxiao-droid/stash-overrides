@@ -1,0 +1,16 @@
+name: 香港晚高峰定时切换
+desc: 20:00 自动切 hongkong，00:00 切回 Fastest，省香港流量
+cron:
+  script:
+    - name: hk-evening-switch
+      cron: '0 20 * * *'
+      timeout: 10
+      argument: 'hongkong'
+    - name: hk-evening-switch
+      cron: '0 0 * * *'
+      timeout: 10
+      argument: 'Fastest'
+script-providers:
+  hk-evening-switch:
+    url: https://cdn.jsdelivr.net/gh/qianyeshanxiao-droid/stash-overrides@main/hk-evening-switch.js
+    interval: 86400
